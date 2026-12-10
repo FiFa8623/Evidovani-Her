@@ -1,0 +1,17 @@
+Projekt: Evidování her
+
+O co jde: konzolová C# aplikace, která slouží k evidování různých her
+
+Třídy: Hra (rodič) - Id, Název, RokVydání, Žánr   metoda GetInfo(), GetAge()
+       Digitální hra : Hra - Platforma, Vydavatel  přepíše GetInfo()
+       Irl hra : Hra - Počet hráčů, Minimální věk  přepíše GetInfo()
+       GameLibrary - AddGame(), RemoveGame(), GetGames(), GetGame()
+       
+Funkce v menu: přidat digitální hru
+               přidat Irl hru
+               vypsat všechny hry
+               najit hru podle jmena
+               smazat hru
+               ulozit do .json
+               ukončit
+       
